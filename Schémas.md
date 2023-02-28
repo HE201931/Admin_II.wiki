@@ -2,4 +2,4 @@
 
 ## Infrastructure (doit encore être peaufiné)
 
-![x drawio](https://user-images.githubusercontent.com/71380301/218403584-ec9d80e2-ed32-4bea-9b16-19dada8f6f1b.png)
+![x drawio](https://user-images.githubusercontent.com/71380301/221874523-fc3ed824-9fd4-43d5-a61a-2b863d0d4199.png)
