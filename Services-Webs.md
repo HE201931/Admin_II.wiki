@@ -2,15 +2,14 @@
 
 Le client a besoin de 3 serveurs webs différents : 
 
-* Le premier utilisable pour revendre les produits en B2B (www.woodytoys.be)
-* Le second utilisable réservés aux revendeurs uniquement (b2b.woodytoys.be)
-* Le troisième utilisable pour la gestion interne de l'entreprise (ERP)
-
+* Le premier utilisé pour revendre les produits en B2B (www.woodytoys.be)
+* Le second réservés aux revendeurs uniquement (b2b.woodytoys.be)
+* Le troisième servant à la gestion interne de l'entreprise (ERP)
 
 ## 2. Besoins techniques
 
-* Les sites webs de l'intranet de l'entreprise et réservés aux revendeurs doivent être réalisés de manière dynamique avec du PHP et une base de données MySQL (base de données commune aux deux sites.
-* Le site vitrine des revendeurs doit être réalisé de manière statique avec une page html (et css)
+* Les sites webs de l'intranet de l'entreprise et réservés aux revendeurs doivent être réalisés de manière dynamique avec du PHP et une base de données MySQL (base de données commune aux deux sites).
+* Le site vitrine des revendeurs doit être réalisé de manière statique avec une page html (et css).
 
 ## 3. Choix architecturaux
 
