@@ -1,5 +1,3 @@
-# Service Web
-
 ## 1. Demande du client
 
 Le client a besoin de 3 serveurs webs différents : 
