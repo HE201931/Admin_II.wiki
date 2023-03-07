@@ -23,11 +23,25 @@ sont appliquées.
  
 ## 4. Solutions logicielles
 
+| Solution | OS | Inclus PHP | Inclus MySQL | Open-Source |
+| --- | --- | --- | --- | --- |
+| IIS | Windows | ❌ | ❌| ❌|
+| Xampp | Cross-plateforme | ✔️ | ✔️| ✔️|
+| NGINX| Cross-plateforme | ❌ (peut être configuré par la suite) | ❌| ✔️|
+| Wamp | Windows | ✔️ | ✔️| ❌|
+| EASYPHP | Windows |✔️ | ✔️|❌|
+| Apache HTTP Server | Cross-plateforme | ✔️ | ❌| ✔️|
 
+Sur base de ce tableau, toutes les solutions fonctionnant sur Windows peuvent être éliminées. Le client ne vise pas la performance mais cherche quelque chose de facile et simple à utiliser et à maintenir. Nous nous tournons de ce fait vers XAMPP (qui fournit le web serveur (avec Apache) et le serveur de base de données (avec MySQL)).
 
-## 5. Conclusion
+## 5. Sources
+
+* [slant.co](https://www.slant.co/versus/11127/21759/~xampp_vs_easyphp-devserver) : Consulté le 07/03/2023
+* [javatpoint.com](https://www.javatpoint.com/xampp-alternatives) : Consulté le 07/03/2023
+* [g2.com](https://www.g2.com/products/apache-server/competitors/alternatives) : Consulté le 07/03/2023
+* [quora.com](https://www.quora.com/What-is-the-difference-between-an-XAMPP-server-and-an-Apache-server) : Consulté le 07/03/2023
+* [similartech.com](https://www.similartech.com/compare/apache-vs-iis) : Consulté le 07/03/2023
 
 ## 6. Schéma global de l'architecture 
 
 ![x drawio](https://user-images.githubusercontent.com/71380301/222974878-d905e539-bfd3-4355-944a-8fe15b56165c.png)
-
