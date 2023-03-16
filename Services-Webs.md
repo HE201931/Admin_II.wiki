@@ -1,6 +1,6 @@
 ## 1. Besoins du client
 
-Le client doit pouvoir héberger trois sites web simultanément.
+* Le client doit pouvoir héberger trois sites web simultanément.
 
 ## 2. Besoins techniques
 Trois sites distincts doivent être fonctionnels :
