@@ -24,7 +24,7 @@ sont appliquées.
 
 | Solution | OS | accepte PHP | Documentation | Open-Source | Prix | Sécurité |
 | --- | --- | --- | --- | --- | --- | --- |
-| IIS | Windows | ❌ | Complète| ❌| Gratuit (dépend de l'utilisation) | Moyenne : beaucoup d'options complexes sont à configurer |
+| IIS | Windows | ❌ | Complète| ❌| Gratuit (dépend de l'utilisation) | Moyenne : beaucoup d'options complexes sont à configurer. De plus; il existe une dépendance vis-à-vis des mises à jour dotnet (code) |
 | NGINX| Cross-plateforme | ❌ (peut être configuré par la suite) | Complète | ✔️| Gratuit | Elevée : beaucoup d'options de base offrent une bonne sécurité |
 | Apache HTTP Server | Cross-plateforme | ✔️ | Complète| ✔️| Gratuit | Elevée : beaucoup d'options de base offrent une bonne sécurité |
 | Lighttpd | Cross-plateforme | ✔️ | Moyenne | ✔️| Gratuit |Moyenne : beaucoup d'options complexes sont à configurer [2] |
