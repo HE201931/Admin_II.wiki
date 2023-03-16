@@ -13,9 +13,9 @@ Trois sites distincts doivent être fonctionnels :
 
 ## 3. Choix architecturaux
 
-* Les sites liés aux revendeurs (statique et dynamique) doivent être accessibles depuis l'extérieur de l'entreprise (DMZ 1 : voir schéma. Cette DMZ est accessible depuis l'extérieur de l'entreprise)
-* Le site de l'intranet de l'entreprise ne peut être accessible depuis l'extérieur (Trusted Zone : tous les services mis en trusted zone ne sont pas accessibles depuis l'extérieur).
-* La base de données doit pouvoir être contactée depuis l'ERP interne et le b2b des revendeurs. Elle sera donc mise dans une seconde DMZ (DMZ 2 : voir schéma). Les IPs internes des machines sont utilisées pour l'envoi de requêtes. Pour blocker les requêtes d'autres machines, un fichier .htaccess est configuré et des commandes telles que
+* Les sites liés aux revendeurs, dont un statique et l'autre dynamique, doivent être accessibles depuis l'extérieur de l'entreprise. Ils sont mis dans une première DMZ accessible depuis l'extérieur.
+* Le site de l'intranet de l'entreprise ne peut être accessible depuis l'extérieur. Il est donc mis en Trusted Zone qui ne sera accessible qu'en interne dans l'entreprise.
+* La base de données doit pouvoir être contactée depuis l'ERP interne et le b2b des revendeurs. Elle sera donc mise dans une seconde DMZ sur laquelle les IPs seront filtrées par un parefeu pour être accessible uniquement par les serveurs Web. Les IPs internes des machines sont utilisées pour l'envoi de requêtes. Pour blocker les requêtes d'autres machines, un fichier .htaccess est configuré et des commandes telles que
 ```
 CREATE USER 'username'@'192.168.0.100' IDENTIFIED BY 'userpassword';
 ```
@@ -41,4 +41,4 @@ Sur base de ce tableau, toutes les solutions fonctionnant sur Windows peuvent ê
 
 ## 6. Schéma global de l'architecture 
 
-![x drawio](https://user-images.githubusercontent.com/71380301/222974878-d905e539-bfd3-4355-944a-8fe15b56165c.png)
+![x drawio](https://user-images.githubusercontent.com/71380301/225567708-1f7a69ef-e71d-49bb-9209-81a2bae1f3a4.png)
