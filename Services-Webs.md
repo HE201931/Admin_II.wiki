@@ -1,13 +1,12 @@
-## 1. Demande du client
+## 1. Besoins du client
 
-Le client a besoin de 3 serveurs webs différents : 
-
-* Le premier utilisé pour revendre les produits en B2B (www.woodytoys.be)
-* Le second réservés aux revendeurs uniquement (b2b.woodytoys.be)
-* Le troisième servant à la gestion interne de l'entreprise (ERP)
+Le client doit pouvoir héberger trois sites web simultanément.
 
 ## 2. Besoins techniques
-
+Trois sites distincts doivent être fonctionnels :
+* Un premier utilisé pour revendre les produits en B2B (www.woodytoys.be).
+* Un second réservés aux revendeurs uniquement (b2b.woodytoys.be).
+* Un troisième servant à la gestion interne de l'entreprise (ERP).
 * Les sites webs de l'intranet de l'entreprise et réservés aux revendeurs doivent être réalisés de manière dynamique avec du PHP et une base de données MySQL (base de données commune aux deux sites).
 * Le site vitrine des revendeurs doit être réalisé de manière statique avec une page html (et css).
 
@@ -23,24 +22,21 @@ sont appliquées.
  
 ## 4. Solutions logicielles
 
-| Solution | OS | Inclus PHP | Inclus MySQL | Open-Source |
-| --- | --- | --- | --- | --- |
-| IIS | Windows | ❌ | ❌| ❌|
-| Xampp | Cross-plateforme | ✔️ | ✔️| ✔️|
-| NGINX| Cross-plateforme | ❌ (peut être configuré par la suite) | ❌| ✔️|
-| Wamp | Windows | ✔️ | ✔️| ❌|
-| EASYPHP | Windows |✔️ | ✔️|❌|
-| Apache HTTP Server | Cross-plateforme | ✔️ | ❌| ✔️|
+| Solution | OS | accepte PHP | Documentation | Open-Source | Prix | Sécurité |
+| --- | --- | --- | --- | --- | --- | --- |
+| IIS | Windows | ❌ | Complète| ❌| Gratuit (dépend de l'utilisation) | Moyenne : beaucoup d'options complexes sont à configurer |
+| NGINX| Cross-plateforme | ❌ (peut être configuré par la suite) | Complète | ✔️| Gratuit | Elevée : beaucoup d'options de base offrent une bonne sécurité |
+| Apache HTTP Server | Cross-plateforme | ✔️ | Complète| ✔️| Gratuit | Elevée : beaucoup d'options de base offrent une bonne sécurité |
+| Lighttpd | Cross-plateforme | ✔️ | Moyenne | ✔️| Gratuit |Moyenne : beaucoup d'options complexes sont à configurer [2] |
 
-Sur base de ce tableau, toutes les solutions fonctionnant sur Windows peuvent être éliminées. Le client ne vise pas la performance mais cherche quelque chose de facile et simple à utiliser et à maintenir. Nous nous tournons de ce fait vers XAMPP (qui fournit le web serveur (avec Apache) et le serveur de base de données (avec MySQL)).
+Sur base de ce tableau, toutes les solutions fonctionnant sur Windows peuvent être éliminées. Le client ne vise pas la performance mais cherche quelque chose de facile et simple à installer, utiliser et maintenir avec une documentation claire. Nous nous décidons de nous tourner vers apache, étant donné qu'il contient nativement les modules nécessaires (contrairement à NGINX [4]) à l'hébergement de code PHP et que la sécurité qu'il propose (pas de .htaccess avec NGINX [3]) est très bonne et bien documentée.
 
 ## 5. Sources
 
-* [slant.co](https://www.slant.co/versus/11127/21759/~xampp_vs_easyphp-devserver) : Consulté le 07/03/2023
-* [javatpoint.com](https://www.javatpoint.com/xampp-alternatives) : Consulté le 07/03/2023
-* [g2.com](https://www.g2.com/products/apache-server/competitors/alternatives) : Consulté le 07/03/2023
-* [quora.com](https://www.quora.com/What-is-the-difference-between-an-XAMPP-server-and-an-Apache-server) : Consulté le 07/03/2023
-* [similartech.com](https://www.similartech.com/compare/apache-vs-iis) : Consulté le 07/03/2023
+* [1][similartech.com](https://www.similartech.com/compare/apache-vs-iis) : Consulté le 07/03/2023
+* [2][wiki.alpinelinux.org](https://wiki.alpinelinux.org/wiki/Lighttpd_Advanced_security)  : Consulté le 16/03/2023
+* [3][hostinger.com](https://www.hostinger.com/tutorials/nginx-vs-apache-what-to-use/) : Consulté le 16/03/2023
+* [4][theserverside.com](https://www.theserverside.com/blog/Coffee-Talk-Java-News-Stories-and-Opinions/Nginx-PHP-FPM-config-example) : Consulté le 16/03/2023
 
 ## 6. Schéma global de l'architecture 
 
