@@ -1,8 +1,9 @@
-## 1. Besoins du client
+## 1. Besoins fonctionnels du client
 
 * Le client doit pouvoir héberger trois sites web simultanément.
 
-## 2. Besoins techniques
+## 2. Besoins techniques du client
+
 Trois sites distincts doivent être fonctionnels :
 * Un premier utilisé pour revendre les produits en B2B (www.woodytoys.be).
 * Un second réservés aux revendeurs uniquement (b2b.woodytoys.be).
