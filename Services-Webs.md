@@ -35,7 +35,7 @@ Dans un soucis de simplicité permis par le virtual hosting offert par apache, l
 
 ## 5. Sources
 
-* [1][similartech.com](https://www.similartech.com/compare/apache-vs-iis), consulté le 07/03/2023
+* [1]Auteur non précisé, [similartech.com](https://www.similartech.com/compare/apache-vs-iis), pas d'historique, consulté le 07/03/2023
 * [2]Mckaygerhard, [wiki.alpinelinux.org](https://wiki.alpinelinux.org/wiki/Lighttpd_Advanced_security), version du 28 août 2019, consulté le 16/03/2023
 * [3]Richard B, [hostinger.com](https://www.hostinger.com/tutorials/nginx-vs-apache-what-to-use/), version du 21 décembre 2022, consulté le 16/03/2023
 * [4]Cameron McKenzie, [theserverside.com](https://www.theserverside.com/blog/Coffee-Talk-Java-News-Stories-and-Opinions/Nginx-PHP-FPM-config-example), version du 27 mai 2022, consulté le 16/03/2023
