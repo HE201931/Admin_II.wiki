@@ -33,13 +33,17 @@ sont appliquées.
 Sur base de ce tableau, toutes les solutions fonctionnant sur Windows peuvent être éliminées. Le client ne vise pas la performance mais cherche quelque chose de facile et simple à installer, utiliser et maintenir avec une documentation claire. Nous nous décidons de nous tourner vers apache, étant donné qu'il contient nativement les modules nécessaires (contrairement à NGINX [4]) à l'hébergement de code PHP et que la sécurité qu'il propose (pas de .htaccess avec NGINX [3]) est très bonne et bien documentée.
 Dans un soucis de simplicité permis par le virtual hosting offert par apache, les 2 serveurs Webs externes tournent sur la même machine. De ce fait, aucun reverse proxy n'est nécessaire pour la redirection des requêtes (qui rajouterait une étape complexe dans la mise en place des services Webs).
 
-## 5. Sources
+## 5. Sécurité
+
+Du côté sécurité, plusieurs choses doivent être mises en place afin d'avoir une base solide. Le support de l'HTTPS est nécessaire afin de pouvoir authentifier et protéger la confidentialité des données. Aussi, le principe du moindre privilège doit être appliqués aux utilisateurs de la base de données. Une fréquence de mise à jour et de patchs d'une semaine semble suffisant si aucune urgence n'est requise. Un backup de base de données est à prévoir au minimum toutes les 24h si son volume n'est pas trop important
+
+## 6. Sources
 
 * [1]Auteur non précisé, [similartech.com](https://www.similartech.com/compare/apache-vs-iis), pas d'historique, consulté le 07/03/2023
 * [2]Mckaygerhard, [wiki.alpinelinux.org](https://wiki.alpinelinux.org/wiki/Lighttpd_Advanced_security), version du 28 août 2019, consulté le 16/03/2023
 * [3]Richard B, [hostinger.com](https://www.hostinger.com/tutorials/nginx-vs-apache-what-to-use/), version du 21 décembre 2022, consulté le 16/03/2023
 * [4]Cameron McKenzie, [theserverside.com](https://www.theserverside.com/blog/Coffee-Talk-Java-News-Stories-and-Opinions/Nginx-PHP-FPM-config-example), version du 27 mai 2022, consulté le 16/03/2023
 
-## 6. Schéma global de l'architecture 
+## 7. Schéma global de l'architecture 
 
 ![x drawio](https://github.com/HE201931/Admin_II/assets/71380301/b6f66ed3-f599-45eb-b297-d5c6feebfcdf)
