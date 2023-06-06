@@ -37,7 +37,16 @@ Dans un soucis de simplicité permis par le virtual hosting offert par apache, l
 
 Du côté sécurité, plusieurs choses doivent être mises en place afin d'avoir une base solide. Le support de l'HTTPS est nécessaire afin de pouvoir authentifier et protéger la confidentialité des données. Aussi, le principe du moindre privilège doit être appliqués aux utilisateurs de la base de données. Une fréquence de mise à jour et de patchs d'une semaine semble suffisant si aucune urgence n'est requise. Un backup de base de données est à prévoir au minimum toutes les 24h si son volume n'est pas trop important
 
-## 6. Sources
+## 6. Etape de configuration
+
+1. Programmer les 3 sites webs distincts
+2. Elaborer un dockerfile avec virtual hosting activé pour les sites webs externes
+3. Mise en place de la base de données dans un conteneur
+4. Mettre en place le volume de la base de données
+5. Tester la connectivités des sites webs à la base de données
+6. Mettre en place des mesures de sécurité
+
+## 7. Sources
 
 * [1]Auteur non précisé, [similartech.com](https://www.similartech.com/compare/apache-vs-iis), pas d'historique, consulté le 07/03/2023
 * [2]Mckaygerhard, [wiki.alpinelinux.org](https://wiki.alpinelinux.org/wiki/Lighttpd_Advanced_security), version du 28 août 2019, consulté le 16/03/2023
